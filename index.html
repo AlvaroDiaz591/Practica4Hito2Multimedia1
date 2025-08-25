@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Series con Web Workers</title>
+  <link rel="stylesheet" href="hola.css">
+</head>
+<body>
+  <h2>Generar Series en Paralelo</h2>
+
+
+  <div style="display: flex; gap: 10px; align-items: flex-start; margin-bottom: 10px;">
+    <div>
+      <label for="limite">Hasta qué número quieres la serie:</label><br>
+      <input type="number" id="limite" value="20">
+    </div>
+    <div>
+      <label for="parrafo">Párrafo:</label><br>
+      <textarea id="parrafo" rows="4" cols="30" placeholder="Escribe un párrafo..."></textarea>
+    </div>
+    <div>
+      <label for="palabra">Palabra:</label><br>
+      <input type="text" id="palabra" placeholder="Palabra a buscar">
+    </div>
+    <div style="align-self: end;">
+      <button id="generar">Generar</button>
+    </div>
+  </div>
+
+  <h3>Resultados:</h3>
+  <pre id="salida"></pre>
+
+  <script src="app.js"></script>
+</body>
+</html>
